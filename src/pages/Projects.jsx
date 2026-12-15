@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Section from "../components/Section";
 import StatusBadge from "../components/StatusBadge";
 import TechList from "../components/TechList";
@@ -20,8 +21,17 @@ function ExternalLink({ href, children }) {
 function FeaturedCard({ project, wide }) {
   return (
     <article
-      className={`flex flex-col rounded-xl border border-gray-200 bg-white p-6 sm:p-8 ${wide ? "md:col-span-2" : ""}`}
+      className={`flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white ${wide ? "md:col-span-2" : ""}`}
     >
+      {project.images?.[0] && (
+        <img
+          src={project.images[0].src}
+          alt=""
+          loading="lazy"
+          className={`w-full border-b border-gray-200 object-cover object-top ${wide ? "aspect-[5/2]" : "aspect-[16/10]"}`}
+        />
+      )}
+      <div className="flex flex-1 flex-col p-6 sm:p-8">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-500">
         <StatusBadge status={project.status} />
         <span>{project.period}</span>
@@ -40,12 +50,16 @@ function FeaturedCard({ project, wide }) {
         <TechList items={project.stack} limit={wide ? 10 : 6} />
       </div>
 
-      {(project.links.live || project.links.repo) && (
-        <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 pt-2">
-          {project.links.live && <ExternalLink href={project.links.live}>Live site</ExternalLink>}
-          {project.links.repo && <ExternalLink href={project.links.repo}>Source code</ExternalLink>}
-        </div>
-      )}
+      <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-2 pt-8">
+        <Link
+          to={`/projects/${project.slug}`}
+          className="rounded-md bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700"
+        >
+          Read the case study<span className="sr-only">: {project.title}</span>
+        </Link>
+        {project.links.live && <ExternalLink href={project.links.live}>Live site</ExternalLink>}
+      </div>
+      </div>
     </article>
   );
 }

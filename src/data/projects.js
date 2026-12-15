@@ -6,6 +6,11 @@
 //
 // status.tone: "live" | "progress" | "prototype" | "neutral"
 
+import cultureCurrencyHome from "../assets/projects/culture-currency-home.jpg";
+import onrecordOverview from "../assets/projects/onrecord-overview.jpg";
+import onrecordReport from "../assets/projects/onrecord-report.jpg";
+import jesuisjemimaaHome from "../assets/projects/jesuisjemimaa-home.jpg";
+
 export const projects = [
   {
     slug: "culture-currency",
@@ -55,6 +60,9 @@ export const projects = [
     next: null,
     stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "Python", "FastAPI", "SQLModel", "PostgreSQL (Neon)", "Alembic", "ChromaDB", "fastembed", "Gemini", "OpenRouter", "Render", "Vercel"],
     links: { live: "https://culture-currency.vercel.app", repo: null },
+    images: [
+      { src: cultureCurrencyHome, alt: "Boafo AI home page: an 'Ask anything about Ghana's heritage' search box beside a sample answer about kente colours with its source shown", caption: "The live home page, with a sample answer and its source." },
+    ],
     repoNote: "Private repo. Happy to walk through the code.",
   },
   {
@@ -103,6 +111,10 @@ export const projects = [
     next: null,
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "TanStack Query", "FastAPI", "SQLAlchemy", "PostgreSQL", "Celery", "Redis", "Docling"],
     links: { live: null, repo: "https://github.com/Bruh-Codes/Onrecord" },
+    images: [
+      { src: onrecordOverview, alt: "OnRecord financial overview for a fictional tomato farm, showing recorded receipts, expenditures, operating surplus and records without evidence", caption: "Demo Day edition: the financial overview, using a fictional farm." },
+      { src: onrecordReport, alt: "OnRecord financing discussion pack showing an owner-declared funding brief, recorded totals and a source-and-completeness table", caption: "The printable discussion pack. The funding request is labelled as the owner's, not a recommendation." },
+    ],
     repoNote: "Team repo (led by Dickson Kamasah). My Demo Day edition is in a private repo.",
   },
   {
@@ -118,7 +130,7 @@ export const projects = [
     summary:
       "Shows what my Mac does on the network (which apps connect where, and how much data they move), blocks tracker and ad domains, and sends DNS lookups over an encrypted connection. Everything stays on the machine. Leak and anonymity checks are planned, not built.",
     problem:
-      "I wanted to see what my own computer does on the network and block trackers for every app, without sending that history to a third-party service.",
+      "Seeing which apps on a Mac talk to which servers, and blocking trackers for every app, without that network history leaving the machine.",
     users: "Me, for now. It's a personal tool for my own Mac.",
     built: [
       "A record of which apps connected where and how much data moved. Never packet contents.",
@@ -185,6 +197,9 @@ export const projects = [
     stack: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Pages"],
     links: { live: null, repo: null },
     repoNote: "Not linked yet: the site is waiting for the artist's sign-off.",
+    images: [
+      { src: jesuisjemimaaHome, alt: "Jesuisjemimaa home page welcoming visitors, with a photo of the artist seated beside one of her framed works", caption: "The home page." },
+    ],
   },
 
   // Other projects: shown as compact cards, no case-study page.

@@ -23,10 +23,12 @@ No typechecker, no formatter config.
 
 ## Structure
 
-- `src/main.jsx` — entrypoint, wraps App in `<BrowserRouter>` (but App uses no `<Routes>`; all sections render simultaneously, scrolled via hash anchors)
-- `src/App.jsx` — renders Navbar + all 4 page sections + Footer
-- Page sections: `PersonalInfo` (#personal), `Experiences` (#experience), `Projects` (#projects), `Contact` (#contact)
-- Assets: profile images in `src/assets/`, resume PDF in `public/resume/` (generated; edit `resume/cv.html`, then `npm run cv`)
+- `src/main.jsx` — entrypoint, wraps App in `<BrowserRouter>`
+- `src/App.jsx` — routes: `/` (home: hero, About, Work, Journey, Background, Contact) and `/projects/:slug` (case studies); `ScrollManager` handles `/#section` links
+- Content lives in `src/data/`: `projects.js` (cards + case studies), `journey.js` (timeline, experience, education, skills), `links.js` (contact links). Null fields are unknown and are hidden, never guessed
+- Shared components in `src/components/`: Navbar, Footer, Section, StatusBadge, TechList, SocialIcons
+- Project screenshots in `src/assets/projects/`; CV source `resume/cv.html` → `npm run cv` → `public/resume/`
+- `vercel.json` rewrites all paths to `index.html` so case-study URLs survive a refresh
 - Deployed at https://heights-portfolio.vercel.app/
 
 ## Quirks
@@ -34,4 +36,4 @@ No typechecker, no formatter config.
 - Contact form uses [EmailJS](https://www.emailjs.com) — service ID, template ID, and public key are hardcoded in `src/pages/Contact.jsx`
 - Social/contact URLs and the CV path live in `src/data/links.js`; `SocialIcons.jsx` renders them (hero, contact, footer)
 - Hero photo is `src/assets/portrait-640.jpg`, a square crop of `Professional Portrait.png` (also copied to `public/og-image.jpg` for link previews)
-- Projects with `private: true` show a "private repo" note instead of a GitHub link, and their live demo link is hidden
+- A project shows a repo or live link only when `links.repo` / `links.live` is set; private repos use `repoNote` instead (RoundUp's demo is hidden on purpose)

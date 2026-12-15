@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { links } from "../data/links";
 
 // Links start with "/" so they also work from a case-study page.
@@ -16,19 +17,19 @@ function Navbar() {
   return (
     <nav className="fixed top-0 left-0 z-50 w-full border-b border-gray-200 bg-white/90 backdrop-blur">
       <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="/#personal" className="font-semibold tracking-tight text-gray-900">
+        <Link to="/#personal" className="font-semibold tracking-tight text-gray-900">
           Daniel Okoh Yeboah
-        </a>
+        </Link>
 
         <div className="hidden md:flex items-center gap-1">
           {menuItems.map((item) => (
-            <a
+            <Link
               key={item.name}
-              href={item.href}
+              to={item.href}
               className="rounded-md px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-gray-900"
             >
               {item.name}
-            </a>
+            </Link>
           ))}
           <a
             href={links.cv}
@@ -62,14 +63,14 @@ function Navbar() {
       {isOpen && (
         <div id="mobile-menu" className="md:hidden border-t border-gray-200 bg-white px-6 py-3">
           {menuItems.map((item) => (
-            <a
+            <Link
               key={item.name}
-              href={item.href}
+              to={item.href}
               className="block py-2 text-gray-800"
               onClick={() => setIsOpen(false)}
             >
               {item.name}
-            </a>
+            </Link>
           ))}
           <a
             href={links.cv}
