@@ -25,7 +25,7 @@ function PersonalInfo() {
             fintech savings apps to AI assistants grounded with RAG and agentic
             workflows. Recently completed the Codetrain AI Accelerator
             Program, and my project from it, Culture Currency, was selected for
-            the GES Startup Program.
+            the GSE Digital AI Startup Accelerator.
           </p>
 
           <p className="mt-3 text-gray-500">Accra, Ghana</p>
@@ -49,7 +49,7 @@ function PersonalInfo() {
 
           <SocialIcons
             className="mt-8 justify-center md:justify-start"
-            linkClassName="text-gray-600 hover:text-green-600"
+            linkClassName="text-gray-600 hover:text-green-700"
           />
         </div>
 

@@ -66,7 +66,7 @@ function Contact() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="bg-green-500 text-white px-6 py-2 rounded font-semibold hover:bg-green-600 disabled:opacity-60 disabled:cursor-not-allowed"
+            className="bg-green-700 text-white px-6 py-2 rounded font-semibold hover:bg-green-800 disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {status === "sending" ? "Sending…" : "Send Message"}
           </button>
@@ -96,7 +96,7 @@ function Contact() {
           </div>
           <div>
             <h3 className="font-semibold text-gray-800 mb-2">Elsewhere</h3>
-            <SocialIcons linkClassName="text-gray-600 hover:text-green-600" />
+            <SocialIcons linkClassName="text-gray-600 hover:text-green-700" />
           </div>
         </div>
       </div>

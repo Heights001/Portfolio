@@ -1,16 +1,30 @@
-# React + Vite
+# Daniel Okoh Yeboah — portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Source for https://heights-portfolio.vercel.app, my personal portfolio and CV.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React 19, Vite 7, Tailwind CSS v4 and React Router, written in plain JSX. Deployed on Vercel, which builds from
+this repository on every push to `main`. The contact form sends through [EmailJS](https://www.emailjs.com).
 
-## React Compiler
+## Run it
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm install
+npm run dev       # local dev server
+npm run lint      # ESLint
+npm run build     # production build in dist/
+npm run preview   # serve the production build
+```
 
-## Expanding the ESLint configuration
+## CV
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The CV PDF in `public/resume/` is generated from `resume/cv.html`. Edit the HTML, then run `npm run cv`
+(needs Google Chrome installed) to rebuild the PDF.
+
+## Layout
+
+- `src/data/` — links and content used across the site
+- `src/components/` — shared pieces (navbar, footer, social icons)
+- `src/pages/` — page sections
+- `vercel.json` — sends every non-file path to `index.html`, so client-side routes work on refresh

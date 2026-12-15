@@ -12,7 +12,7 @@ function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-green-500 p-4 fixed top-0 left-0 z-50 w-full shadow-md">
+    <nav className="bg-green-700 p-4 fixed top-0 left-0 z-50 w-full shadow-md">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
         <div className="text-white text-2xl font-bold">
@@ -25,7 +25,7 @@ function Navbar() {
             <a
               key={item.name}
               href={item.href}
-              className="text-white hover:bg-green-700 px-4 py-2 rounded"
+              className="text-white hover:bg-green-800 px-4 py-2 rounded"
             >
               {item.name}
             </a>

@@ -3,7 +3,7 @@ const projects = [
     title: "Culture Currency",
     period: "Jul 2026 – Present",
     description:
-      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and language, built in the Codetrain AI Accelerator Program and selected for the GES Startup Program. A RAG chatbot grounds answers in curated sources, with tool calling, streaming responses, a plan-and-execute agent, and a full developer lab.",
+      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and language, built in the Codetrain AI Accelerator Program and selected for the GSE Digital AI Startup Accelerator. A RAG chatbot grounds answers in curated sources, with tool calling, streaming responses, a plan-and-execute agent, and a full developer lab.",
     tech: ["Python", "FastAPI", "TypeScript", "React", "ChromaDB", "Gemini", "Tailwind CSS"],
     github: "https://github.com/Heights001/Culture-Currency",
     private: true
@@ -14,8 +14,7 @@ const projects = [
     description:
       "A full-stack \"susu\" spare-change savings PWA that rounds up each purchase and saves the difference, with an AI savings advisor. Mobile money integration (Hubtel, Paystack), PIN-based security hardening, strict decimal arithmetic for all money values, and fail-closed security state.",
     tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Redis", "Paystack / Hubtel MoMo"],
-    github: "https://github.com/Heights001/Round-Up",
-    live: "https://round-up-change.vercel.app/",
+    github: "https://github.com/Heights001/roundup",
     private: true
   },
   {
@@ -26,7 +25,7 @@ const projects = [
     tech: ["React", "Node.js", "Express", "Firebase", "Sightengine AI", "Tailwind CSS"],
     github: "https://github.com/Heights001/True-Trace-App",
     live: "https://true-trace-app.vercel.app/",
-    private: false
+    private: true
   },
   {
     title: "SYSTRAFMG",
@@ -126,7 +125,7 @@ function Projects() {
               ) : (
                 <a
                   href={project.github}
-                  className="text-green-600 font-medium hover:underline"
+                  className="text-green-700 font-medium hover:underline"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -134,10 +133,10 @@ function Projects() {
                 </a>
               )}
 
-              {project.live && !project.private && (
+              {project.live && (
                 <a
                   href={project.live}
-                  className="text-green-600 font-medium hover:underline"
+                  className="text-green-700 font-medium hover:underline"
                   target="_blank"
                   rel="noreferrer"
                 >
