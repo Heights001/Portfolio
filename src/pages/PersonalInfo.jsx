@@ -4,53 +4,43 @@ import { links } from "../data/links";
 
 function PersonalInfo() {
   return (
-    <section id="personal" className="pt-28 pb-12 px-6 max-w-7xl mx-auto">
-      <div className="bg-gray-100 rounded-lg shadow-md p-8 md:p-12 flex flex-col-reverse md:flex-row items-center gap-10">
-        <div className="flex-1 text-center md:text-left">
-          <span className="inline-flex items-center gap-2 text-sm font-medium text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1">
-            <span className="w-2 h-2 rounded-full bg-green-500"></span>
-            Open to entry-level Software Engineer roles
-          </span>
-
-          <h1 className="mt-5 font-bold text-4xl sm:text-5xl tracking-tight text-gray-800">
-            Daniel Okoh Yeboah
-          </h1>
-
-          <h2 className="text-xl sm:text-2xl text-green-700 font-semibold mt-3">
-            Full-Stack &amp; AI Application Engineer
-          </h2>
-
-          <p className="mt-5 text-lg text-gray-700 max-w-2xl">
-            I design, build, and ship web and mobile products end to end — from
-            fintech savings apps to AI assistants grounded with RAG and agentic
-            workflows. Recently completed the Codetrain AI Accelerator
-            Program, and my project from it, Culture Currency, was selected for
-            the GSE Digital AI Startup Accelerator.
+    <section id="personal" className="pt-32 pb-20 sm:pt-40 sm:pb-24 bg-stone-50 border-b border-gray-200">
+      <div className="max-w-5xl mx-auto px-6 flex flex-col-reverse md:flex-row md:items-center gap-12">
+        <div className="flex-1">
+          <p className="inline-flex items-center gap-2 text-sm font-medium text-emerald-800">
+            <span className="w-2 h-2 rounded-full bg-emerald-600" aria-hidden="true"></span>
+            Open to entry-level software engineering roles
           </p>
 
+          <h1 className="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight text-gray-900">
+            Daniel Okoh Yeboah
+          </h1>
+          <p className="mt-3 text-xl text-gray-700">Software Engineer · AI &amp; Product Development</p>
+
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-gray-600">
+            I build web apps and AI features, from the first idea to something people can use. Recently: an
+            assistant for Ghanaian culture and travel built with RAG and agents, a team product for farmers
+            preparing for financing, and a few tools of my own.
+          </p>
           <p className="mt-3 text-gray-500">Accra, Ghana</p>
 
-          <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              href="#work"
+              className="rounded-md bg-gray-900 px-5 py-3 font-semibold text-white hover:bg-gray-700"
+            >
+              See my work
+            </a>
             <a
               href={links.cv}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-gray-800 text-white rounded-md px-6 py-3 font-semibold hover:bg-gray-900"
+              className="rounded-md border border-gray-300 bg-white px-5 py-3 font-semibold text-gray-900 hover:border-gray-900"
             >
               View CV
             </a>
-            <a
-              href="#contact"
-              className="border-2 border-gray-800 text-gray-800 rounded-md px-6 py-3 font-semibold hover:bg-gray-800 hover:text-white"
-            >
-              Get in touch
-            </a>
+            <SocialIcons className="ml-1" linkClassName="text-gray-500 hover:text-gray-900" />
           </div>
-
-          <SocialIcons
-            className="mt-8 justify-center md:justify-start"
-            linkClassName="text-gray-600 hover:text-green-700"
-          />
         </div>
 
         <img
@@ -58,7 +48,7 @@ function PersonalInfo() {
           alt="Portrait of Daniel Okoh Yeboah"
           width="256"
           height="256"
-          className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover ring-4 ring-green-400 shadow-lg"
+          className="w-40 h-40 md:w-64 md:h-64 rounded-full object-cover ring-1 ring-gray-200 shadow-sm"
         />
       </div>
     </section>

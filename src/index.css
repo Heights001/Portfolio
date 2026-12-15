@@ -1,6 +1,17 @@
 @import "tailwindcss";
 
-/* Keep section headings visible below the fixed navbar when jumping to #anchors */
 html {
+  /* Keep section headings visible below the fixed navbar when jumping to #anchors */
   scroll-padding-top: 5rem;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

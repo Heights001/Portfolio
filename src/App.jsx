@@ -1,18 +1,24 @@
 import Navbar from "./components/Navbar";
-import PersonalInfo from "./pages/PersonalInfo";
-import Experiences from "./pages/Experiences";
-import Projects from "./pages/Projects";
-import Contact from "./pages/Contact";
 import Footer from "./components/Footer";
+import PersonalInfo from "./pages/PersonalInfo";
+import About from "./pages/About";
+import Projects from "./pages/Projects";
+import Journey from "./pages/Journey";
+import Background from "./pages/Background";
+import Contact from "./pages/Contact";
 
 function App() {
   return (
     <>
       <Navbar />
-      <PersonalInfo />
-      <Experiences />
-      <Projects />
-      <Contact />
+      <main>
+        <PersonalInfo />
+        <About />
+        <Projects />
+        <Journey />
+        <Background />
+        <Contact />
+      </main>
       <Footer />
     </>
   );

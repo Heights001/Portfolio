@@ -1,31 +1,31 @@
 import { useState } from "react";
 import { links } from "../data/links";
 
+// Links start with "/" so they also work from a case-study page.
 const menuItems = [
-  { name: "About", href: "#personal" },
-  { name: "Skills", href: "#experience" },
-  { name: "Projects", href: "#projects" },
-  { name: "Contact", href: "#contact" },
+  { name: "About", href: "/#about" },
+  { name: "Work", href: "/#work" },
+  { name: "Journey", href: "/#journey" },
+  { name: "Background", href: "/#background" },
+  { name: "Contact", href: "/#contact" },
 ];
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-green-700 p-4 fixed top-0 left-0 z-50 w-full shadow-md">
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
-        {/* Logo */}
-        <div className="text-white text-2xl font-bold">
-          <a href="#personal">Heights</a>
-        </div>
+    <nav className="fixed top-0 left-0 z-50 w-full border-b border-gray-200 bg-white/90 backdrop-blur">
+      <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="/#personal" className="font-semibold tracking-tight text-gray-900">
+          Daniel Okoh Yeboah
+        </a>
 
-        {/* Desktop Menu */}
-        <div className="hidden md:flex space-x-2">
+        <div className="hidden md:flex items-center gap-1">
           {menuItems.map((item) => (
             <a
               key={item.name}
               href={item.href}
-              className="text-white hover:bg-green-800 px-4 py-2 rounded"
+              className="rounded-md px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-gray-900"
             >
               {item.name}
             </a>
@@ -34,42 +34,38 @@ function Navbar() {
             href={links.cv}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-white text-green-700 font-semibold hover:bg-green-50 px-4 py-2 rounded"
+            className="ml-2 rounded-md bg-gray-900 px-3 py-2 text-sm font-semibold text-white hover:bg-gray-700"
           >
-            View CV
+            CV
           </a>
         </div>
 
-        {/* Hamburger */}
-        <div className="md:hidden">
-          <button
-            type="button"
-            onClick={() => setIsOpen(!isOpen)}
-            className="text-white"
-            aria-label={isOpen ? "Close menu" : "Open menu"}
-            aria-expanded={isOpen}
-            aria-controls="mobile-menu"
-          >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d={isOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"}
-              />
-            </svg>
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setIsOpen(!isOpen)}
+          className="md:hidden -mr-2 rounded-md p-2 text-gray-900 hover:bg-gray-100"
+          aria-label={isOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
+        >
+          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
+              d={isOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"}
+            />
+          </svg>
+        </button>
       </div>
 
-      {/* Mobile Menu */}
       {isOpen && (
-        <div id="mobile-menu" className="md:hidden mt-2">
+        <div id="mobile-menu" className="md:hidden border-t border-gray-200 bg-white px-6 py-3">
           {menuItems.map((item) => (
             <a
               key={item.name}
               href={item.href}
-              className="block text-white px-4 py-2"
+              className="block py-2 text-gray-800"
               onClick={() => setIsOpen(false)}
             >
               {item.name}
@@ -79,7 +75,7 @@ function Navbar() {
             href={links.cv}
             target="_blank"
             rel="noopener noreferrer"
-            className="block text-white font-semibold px-4 py-2"
+            className="block py-2 font-semibold text-gray-900"
             onClick={() => setIsOpen(false)}
           >
             View CV

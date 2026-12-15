@@ -1,10 +1,11 @@
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
+import Section from "../components/Section";
 import SocialIcons from "../components/SocialIcons";
 import { links } from "../data/links";
 
 const inputClass =
-  "w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500";
+  "mt-1 block w-full rounded-md border border-gray-300 bg-white px-4 py-2.5 text-gray-900 focus:border-gray-900 focus:outline-none focus:ring-1 focus:ring-gray-900";
 
 function Contact() {
   const form = useRef();
@@ -31,76 +32,70 @@ function Contact() {
   };
 
   return (
-    <section id="contact" className="p-6 max-w-7xl mx-auto bg-gray-100 mt-10 rounded-lg">
-      <div className="flex items-center mb-6">
-        <div className="h-12 w-2 bg-green-500"></div>
-        <h2 className="font-bold text-2xl sm:text-4xl ml-5">Contact Me</h2>
-      </div>
-
-      <p className="text-gray-700 max-w-2xl mb-10">
-        I'm looking for an entry-level Software Engineer role and I'm open to
-        collaborations. Send a message and I'll get back to you as soon as I can.
-      </p>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-        <form
-          ref={form}
-          onSubmit={sendEmail}
-          className="bg-white p-6 rounded-lg shadow space-y-4"
-        >
+    <Section
+      id="contact"
+      eyebrow="Contact"
+      title="Get in touch"
+      intro="I'm looking for an entry-level software engineering role, and I'm happy to talk about any of these projects. Send a message and I'll reply as soon as I can."
+      className="bg-stone-50 border-t border-gray-200"
+    >
+      <div className="grid gap-12 md:grid-cols-5">
+        <form ref={form} onSubmit={sendEmail} className="md:col-span-3 space-y-5">
           <label className="block">
-            <span className="sr-only">Your name</span>
-            <input type="text" name="user_name" placeholder="Your Name" required className={inputClass} />
+            <span className="text-sm font-medium text-gray-800">Name</span>
+            <input type="text" name="user_name" autoComplete="name" required className={inputClass} />
           </label>
 
           <label className="block">
-            <span className="sr-only">Your email</span>
-            <input type="email" name="user_email" placeholder="Your Email" required className={inputClass} />
+            <span className="text-sm font-medium text-gray-800">Email</span>
+            <input type="email" name="user_email" autoComplete="email" required className={inputClass} />
           </label>
 
           <label className="block">
-            <span className="sr-only">Your message</span>
-            <textarea name="message" rows="5" placeholder="Your Message" required className={inputClass}></textarea>
+            <span className="text-sm font-medium text-gray-800">Message</span>
+            <textarea name="message" rows="5" required className={inputClass}></textarea>
           </label>
 
-          <button
-            type="submit"
-            disabled={status === "sending"}
-            className="bg-green-700 text-white px-6 py-2 rounded font-semibold hover:bg-green-800 disabled:opacity-60 disabled:cursor-not-allowed"
-          >
-            {status === "sending" ? "Sending…" : "Send Message"}
-          </button>
+          <div className="flex flex-wrap items-center gap-4">
+            <button
+              type="submit"
+              disabled={status === "sending"}
+              className="rounded-md bg-gray-900 px-5 py-3 font-semibold text-white hover:bg-gray-700 disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              {status === "sending" ? "Sending…" : "Send message"}
+            </button>
 
-          <p aria-live="polite" className="text-sm min-h-5">
-            {status === "sent" && (
-              <span className="text-green-700">Thanks! Your message was sent.</span>
-            )}
-            {status === "error" && (
-              <span className="text-red-600">
-                Something went wrong. Please try again or email me directly.
-              </span>
-            )}
-          </p>
+            <p aria-live="polite" className="text-sm">
+              {status === "sent" && <span className="text-emerald-800">Thanks, your message was sent.</span>}
+              {status === "error" && (
+                <span className="text-red-700">Something went wrong. Please try again or email me directly.</span>
+              )}
+            </p>
+          </div>
         </form>
 
-        <div className="space-y-6">
+        <dl className="md:col-span-2 space-y-6">
           <div>
-            <h3 className="font-semibold text-gray-800">Email</h3>
-            <a href={`mailto:${links.email}`} className="text-green-700 hover:underline break-all">
-              {links.email}
-            </a>
+            <dt className="text-sm font-semibold uppercase tracking-wider text-gray-500">Email</dt>
+            <dd className="mt-1">
+              <a href={`mailto:${links.email}`} className="break-all text-gray-900 underline decoration-gray-300 underline-offset-4 hover:decoration-gray-900">
+                {links.email}
+              </a>
+            </dd>
           </div>
           <div>
-            <h3 className="font-semibold text-gray-800">Location</h3>
-            <p className="text-gray-700">Accra, Ghana</p>
+            <dt className="text-sm font-semibold uppercase tracking-wider text-gray-500">Location</dt>
+            <dd className="mt-1 text-gray-900">Accra, Ghana</dd>
           </div>
           <div>
-            <h3 className="font-semibold text-gray-800 mb-2">Elsewhere</h3>
-            <SocialIcons linkClassName="text-gray-600 hover:text-green-700" />
+            <dt className="text-sm font-semibold uppercase tracking-wider text-gray-500">Elsewhere</dt>
+            <dd className="mt-2">
+              <SocialIcons linkClassName="text-gray-500 hover:text-gray-900" />
+            </dd>
           </div>
-        </div>
+        </dl>
       </div>
-    </section>
+    </Section>
   );
 }
 
