@@ -1,4 +1,4 @@
-import profile from "../assets/profile-640.jpg";
+import profile from "../assets/portrait-640.jpg";
 import SocialIcons from "../components/SocialIcons";
 import { links } from "../data/links";
 
@@ -57,7 +57,7 @@ function PersonalInfo() {
           alt="Portrait of Daniel Okoh Yeboah"
           width="256"
           height="256"
-          className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover object-top ring-4 ring-green-400 shadow-lg"
+          className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover ring-4 ring-green-400 shadow-lg"
         />
       </div>
     </section>

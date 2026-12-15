@@ -6,42 +6,43 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>Daniel Okoh Yeboah — CV</title>
+<title>Daniel Okoh Yeboah CV</title>
 <style>
-  @page { size: Letter; margin: 0.35in 0.5in; }
+  @page { size: Letter; margin: 0.65in 0.75in; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     font-family: "Times New Roman", Times, serif;
-    font-size: 10pt;
-    line-height: 1.2;
+    font-size: 11pt;
+    line-height: 1.4;
     color: #1f2937;
   }
-  a { color: #2f6b5e; }
-  header { text-align: center; border-bottom: 2px solid #2f5d55; padding-bottom: 6px; }
-  h1 { margin: 0; font-size: 20pt; letter-spacing: 1.5px; color: #1e293b; }
-  .role { margin: 2px 0 4px; font-size: 12pt; font-weight: bold; color: #2f6b5e; }
-  .contact { color: #4b5563; font-size: 10pt; }
-  .contact span + span::before { content: "|"; margin: 0 8px; color: #9ca3af; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; padding-bottom: 12px; border-bottom: 1.5px solid #2f5d55; }
+  h1 { margin: 0; font-size: 22pt; letter-spacing: 1px; color: #1e293b; }
+  .role { margin: 4px 0 8px; font-size: 12.5pt; color: #2f6b5e; }
+  .contact { margin: 0; color: #4b5563; font-size: 10.5pt; }
+  .contact span + span::before { content: "·"; margin: 0 10px; color: #9ca3af; }
   h2 {
-    margin: 8px 0 4px;
-    padding-bottom: 2px;
+    margin: 22px 0 10px;
+    padding-bottom: 3px;
     border-bottom: 1px solid #d1d5db;
-    font-size: 11pt;
-    letter-spacing: 2px;
+    font-size: 11.5pt;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     color: #2f6b5e;
   }
   p { margin: 0; }
-  .skills p { margin-bottom: 1px; }
-  .proj { margin-bottom: 3px; break-inside: avoid; }
-  .proj-head { font-weight: bold; font-size: 11pt; }
-  .proj-head em { font-weight: normal; color: #6b7280; font-size: 10pt; margin-left: 6px; }
-  .stack { font-style: italic; color: #2f6b5e; font-size: 9.5pt; }
-  ul { margin: 1px 0 0; padding-left: 18px; }
-  li { margin-bottom: 1px; }
-  .row { display: flex; justify-content: space-between; }
-  .row em { color: #6b7280; }
+  .skills p { margin-bottom: 4px; }
+  .proj { margin-bottom: 16px; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; }
+  .head b { font-size: 11.5pt; }
+  .head span { color: #6b7280; font-size: 10.5pt; }
+  .stack { color: #6b7280; font-size: 10pt; margin-top: 1px; }
+  ul { margin: 5px 0 0; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  .row { display: flex; justify-content: space-between; margin-bottom: 4px; }
+  .row span:last-child { color: #6b7280; }
 </style>
 </head>
 <body>
@@ -56,75 +57,86 @@
   </p>
 </header>
 
-<h2>Professional Summary</h2>
+<h2>Summary</h2>
 <p>
-  Full-stack and AI application developer who designs, builds, and ships production web and mobile products from architecture
-  through deployment. Experienced across fintech, e-commerce, and AI-powered platforms, and applying modern AI engineering practices
-  including retrieval-augmented generation (RAG) and agentic workflows. Also builds security-focused macOS systems tools in Python.
-  Seeking an entry-level Software Engineer role to bring this building experience into a team environment while continuing to grow.
+  Software engineer based in Accra. I build full-stack web apps and AI features, mostly with React, TypeScript,
+  Python and FastAPI. Recent work includes a savings app with mobile money payments, a RAG chatbot for Ghanaian
+  culture and tourism, and two macOS tools built for my own Mac. Trained at Codetrain and currently in its AI
+  Accelerator Program. Looking for an entry-level software engineering role on a team where I can keep learning.
 </p>
 
-<h2>Technical Skills</h2>
+<h2>Skills</h2>
 <div class="skills">
-  <p><b>Languages:</b> HTML, CSS, JavaScript, TypeScript, Python, Shell</p>
-  <p><b>Frontend:</b> React/Vite, React Native, TailwindCSS, TanStack Query, PWA development</p>
-  <p><b>Backend:</b> Node.js, Express.js, FastAPI, SQLModel, Pydantic, Python asyncio, Firebase, REST API design, authentication &amp; security hardening</p>
-  <p><b>Data &amp; Infra:</b> PostgreSQL, MongoDB, SQLite, Redis, Alembic migrations, Docker, Railway, Vercel, macOS launchd</p>
-  <p><b>AI Engineering:</b> Retrieval-Augmented Generation (RAG), agentic AI, prompt engineering, provider-agnostic LLM integration (OpenRouter, Google AI Studio), local models (Ollama)</p>
-  <p><b>Tools:</b> Git/GitHub, Postman, version control workflows, Claude Code, VS Code</p>
+  <p><b>Languages:</b> JavaScript, TypeScript, Python, HTML, CSS, Shell</p>
+  <p><b>Frontend:</b> React, Vite, React Native, Tailwind CSS, TanStack Query, PWAs</p>
+  <p><b>Backend:</b> FastAPI, Pydantic, SQLModel, asyncio, Node.js, Express, Firebase, REST APIs, authentication</p>
+  <p><b>Data and deployment:</b> PostgreSQL, SQLite, MongoDB, Redis, Alembic, Docker, Vercel, Railway</p>
+  <p><b>AI:</b> RAG, tool calling and agents, prompt engineering, OpenRouter, Google AI Studio, Ollama</p>
+  <p><b>Tools:</b> Git and GitHub, Postman, VS Code, Claude Code</p>
 </div>
 
-<h2>Recent Projects</h2>
+<h2>Projects</h2>
 
 <div class="proj">
-  <div class="proj-head">Culture Currency — AI Cultural Heritage Platform<em>July 2026 – Present</em></div>
-  <div class="stack">React, TypeScript, Python, FastAPI, TailwindCSS</div>
+  <div class="head"><b>Culture Currency</b><span>July 2026 – present</span></div>
+  <div class="stack">React, TypeScript, Python, FastAPI, Tailwind CSS</div>
   <ul>
-    <li>Building an AI-powered platform for Ghanaian culture, tourism, and language as part of the Codetrain AI Accelerator Program.</li>
-    <li>Developing a RAG-based chatbot that grounds answers to cultural and historical questions in curated knowledge sources for accuracy.</li>
-    <li>Structured the build as a milestone-based AI engineering curriculum, progressing from prompt engineering through RAG to agentic systems.</li>
+    <li>An AI assistant for Ghanaian culture, tourism and language, built in the Codetrain AI Accelerator Program.</li>
+    <li>The chatbot uses RAG to answer cultural and historical questions from a curated set of sources, so it
+      sticks to what those sources say.</li>
+    <li>Built in stages: prompt engineering first, then retrieval, then agents with tool calling.</li>
   </ul>
 </div>
 
 <div class="proj">
-  <div class="proj-head">SYSTRAFMG — macOS Network Privacy Tool<em>July 2026 – Present</em></div>
-  <div class="stack">Python, asyncio, FastAPI, SQLite, TypeScript, React, Shell, launchd, Ollama</div>
+  <div class="head"><b>SYSTRAFMG</b><span>July 2026 – present</span></div>
+  <div class="stack">Python, asyncio, FastAPI, SQLite, React, TypeScript, Shell, launchd, Ollama</div>
   <ul>
-    <li>Built a local DNS resolver and connection collector that shows which apps connected where and how much data moved, and blocks tracker and ad domains system-wide at the DNS level.</li>
-    <li>Forwards lookups over encrypted DNS from an unprivileged worker, with a separate root watchdog that restores the original DNS settings the moment the resolver stops answering.</li>
-    <li>Runs daily as a background login service with a local dashboard; a local LLM writes plain-language briefings so raw history never leaves the machine.</li>
+    <li>A network privacy tool for macOS. It shows which apps connect where and how much data they send, blocks
+      tracker and ad domains, and sends DNS lookups over an encrypted connection.</li>
+    <li>The DNS resolver runs without root. A separate watchdog puts the Mac's original DNS settings back if the
+      resolver stops responding, so a crash doesn't take the internet down with it.</li>
+    <li>Runs in the background from login, with a local dashboard. A model running on the Mac through Ollama writes
+      a short daily summary, so the network history never leaves the machine.</li>
   </ul>
 </div>
 
 <div class="proj">
-  <div class="proj-head">RoundUp — AI-Powered Digital Savings App<em>March 2025 – June 2026</em></div>
-  <div class="stack">React, Vite, TypeScript, FastAPI, PostgreSQL, Redis, Paystack/Hubtel MoMo API</div>
+  <div class="head"><b>RoundUp</b><span>March 2025 – June 2026</span></div>
+  <div class="stack">React, Vite, TypeScript, FastAPI, PostgreSQL, Redis, Paystack and Hubtel APIs</div>
   <ul>
-    <li>Built a full-stack "susu" (spare-change savings) PWA with an AI savings advisor, deployed to Vercel and Railway for development/demo testing.</li>
-    <li>Designed and built mobile money payment integration (Hubtel and Paystack) and PIN-based security hardening, currently in development with end-to-end flows not yet live.</li>
-    <li>Designed the data layer using strict decimal-based arithmetic for all monetary values and fail-closed security state to protect funds.</li>
+    <li>A savings app based on susu: it rounds each purchase up and saves the spare change, with an AI savings
+      advisor. Deployed to Vercel and Railway for testing.</li>
+    <li>Integrated Hubtel and Paystack for mobile money and added PIN-based security. The payment flows are still
+      in development and not live yet.</li>
+    <li>Money is stored and calculated as decimals, never floats, and the app blocks actions when its security
+      state is unclear instead of carrying on.</li>
   </ul>
 </div>
 
 <div class="proj">
-  <div class="proj-head">True Trace — Full-Stack Verification App<em>Jan 2026 – March 2026</em></div>
-  <div class="stack">React, JavaScript, TailwindCSS, Firebase, SightEngine API</div>
+  <div class="head"><b>True Trace</b><span>January – March 2026</span></div>
+  <div class="stack">React, JavaScript, Tailwind CSS, Firebase, Sightengine API</div>
   <ul>
-    <li>Built a full-stack app that detects AI-generated images by integrating the SightEngine API with a Firebase backend, as part of the Codetrain bootcamp, with clean API integration and component-based design.</li>
+    <li>A web app that checks whether an image is AI-generated, using the Sightengine API with a Firebase backend.
+      Built during the Codetrain bootcamp.</li>
+    <li>Live at true-trace-app.vercel.app.</li>
   </ul>
 </div>
 
 <div class="proj">
-  <div class="proj-head">True Wipe — Mac App Cleaner (CLI &amp; GUI)<em>July 2026 – Nov 2026</em></div>
-  <div class="stack">Python, Tkinter, macOS Spotlight, AppleScript</div>
+  <div class="head"><b>True Wipe</b><span>July – November 2026</span></div>
+  <div class="stack">Python, Tkinter, AppleScript</div>
   <ul>
-    <li>Built a CLI and GUI that find leftover app files via Spotlight and targeted Library scans, grouped by category with a reclaimable-size summary.</li>
-    <li>Safe by default: dry-run preview, per-file confirmation, moves to Trash rather than deleting, backed by unit and security tests.</li>
+    <li>Finds the files macOS apps leave behind after they're deleted, using Spotlight and Library folder scans,
+      and groups them by type with the total size.</li>
+    <li>Comes as a command-line tool and a desktop app. It previews before deleting, can confirm each file, and
+      moves files to the Trash instead of removing them. Covered by unit and security tests.</li>
   </ul>
 </div>
 
-<h2>Education &amp; Certifications</h2>
-<div class="row"><span><b>Certification in Software Engineering</b> — Codetrain</span><em>2023</em></div>
-<div class="row"><span><b>Bawjiase Senior High School</b> — Business track, WASSCE</span><em>2013 – 2016</em></div>
+<h2>Education and Training</h2>
+<div class="row"><span><b>Codetrain</b>, Certificate in Software Engineering</span><span>2023</span></div>
+<div class="row"><span><b>Bawjiase Senior High School</b>, WASSCE (Business)</span><span>2013 – 2016</span></div>
 </body>
 </html>

@@ -33,5 +33,5 @@ No typechecker, no formatter config.
 
 - Contact form uses [EmailJS](https://www.emailjs.com) — service ID, template ID, and public key are hardcoded in `src/pages/Contact.jsx`
 - Social/contact URLs and the CV path live in `src/data/links.js`; `SocialIcons.jsx` renders them (hero, contact, footer)
-- Hero photo is `src/assets/profile-640.jpg`, a resized copy of `profilepic.jpg`
+- Hero photo is `src/assets/portrait-640.jpg`, a square crop of `Professional Portrait.png` (also copied to `public/og-image.jpg` for link previews)
 - Projects with `private: true` show a "private repo" note instead of a GitHub link, and their live demo link is hidden
