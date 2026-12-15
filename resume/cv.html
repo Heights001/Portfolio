@@ -8,13 +8,13 @@
 <meta charset="UTF-8" />
 <title>Daniel Okoh Yeboah CV</title>
 <style>
-  @page { size: Letter; margin: 0.65in 0.75in; }
+  @page { size: Letter; margin: 0.55in 0.7in; }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     font-family: "Times New Roman", Times, serif;
     font-size: 11pt;
-    line-height: 1.4;
+    line-height: 1.35;
     color: #1f2937;
   }
   a { color: inherit; text-decoration: none; }
@@ -24,7 +24,7 @@
   .contact { margin: 0; color: #4b5563; font-size: 10.5pt; }
   .contact span + span::before { content: "·"; margin: 0 10px; color: #9ca3af; }
   h2 {
-    margin: 22px 0 10px;
+    margin: 18px 0 8px;
     padding-bottom: 3px;
     border-bottom: 1px solid #d1d5db;
     font-size: 11.5pt;
@@ -34,13 +34,16 @@
   }
   p { margin: 0; }
   .skills p { margin-bottom: 4px; }
-  .proj { margin-bottom: 16px; break-inside: avoid; }
+  .proj { margin-bottom: 12px; }
+  .head, .stack { break-after: avoid; }
+  li { break-inside: avoid; }
   .head { display: flex; justify-content: space-between; align-items: baseline; }
   .head b { font-size: 11.5pt; }
-  .head span { color: #6b7280; font-size: 10.5pt; }
+  .head > span:last-child { color: #6b7280; font-size: 10.5pt; }
+  .head i { color: #6b7280; font-size: 10.5pt; margin-left: 6px; }
   .stack { color: #6b7280; font-size: 10pt; margin-top: 1px; }
   ul { margin: 5px 0 0; padding-left: 18px; }
-  li { margin-bottom: 4px; }
+  li { margin-bottom: 3px; }
   .row { display: flex; justify-content: space-between; margin-bottom: 4px; }
   .row span:last-child { color: #6b7280; }
 </style>
@@ -48,7 +51,7 @@
 <body>
 <header>
   <h1>DANIEL OKOH YEBOAH</h1>
-  <p class="role">Full-Stack &amp; AI Application Engineer</p>
+  <p class="role">Software Engineer · AI &amp; Product Development</p>
   <p class="contact">
     <span>Accra, Ghana</span><span>+233 50 332 3739</span><span>danielyboah777@gmail.com</span>
   </p>
@@ -59,20 +62,22 @@
 
 <h2>Summary</h2>
 <p>
-  Software engineer based in Accra. I build full-stack web apps and AI features, mostly with React, TypeScript,
-  Python and FastAPI. Recent work includes a savings app with mobile money payments, a RAG chatbot for Ghanaian
-  culture and tourism, and two macOS tools built for my own Mac. Trained at Codetrain and completed its AI
-  Accelerator Program in November 2026. My project from it, Culture Currency, was selected for the GSE Digital AI Startup Accelerator. Looking for an entry-level software engineering role on a team where I can keep learning.
+  Software engineer based in Accra. I build web apps and AI features, mostly with React, TypeScript, Python and
+  FastAPI. Recent work includes a RAG and agent-based assistant for Ghanaian culture and tourism, a team product for
+  farmers preparing for financing, and a savings app with mobile money integration. Trained at Codetrain
+  (2024–2026) and completed its AI Accelerator Program in November 2026. My project from it, Culture Currency, was
+  selected for the GSE Digital AI Startup Accelerator. Looking for an entry-level software engineering role on a
+  team where I can keep learning.
 </p>
 
 <h2>Skills</h2>
 <div class="skills">
   <p><b>Languages:</b> JavaScript, TypeScript, Python, HTML, CSS, Shell</p>
-  <p><b>Frontend:</b> React, Vite, React Native, Tailwind CSS, TanStack Query, PWAs</p>
-  <p><b>Backend:</b> FastAPI, Pydantic, SQLModel, asyncio, Node.js, Express, Firebase, REST APIs, authentication</p>
-  <p><b>Data and deployment:</b> PostgreSQL, SQLite, MongoDB, Redis, Alembic, Docker, Vercel, Railway</p>
-  <p><b>AI:</b> RAG, tool calling and agents, prompt engineering, OpenRouter, Google AI Studio, Ollama</p>
-  <p><b>Tools:</b> Git and GitHub, Postman, VS Code, Claude Code</p>
+  <p><b>Frontend:</b> React, Vite, Tailwind CSS, Astro, Next.js, TanStack Query, PWAs, React Native (Expo)</p>
+  <p><b>Backend:</b> FastAPI, Pydantic, SQLModel and SQLAlchemy, asyncio, Node.js, Express, Celery, REST APIs, authentication</p>
+  <p><b>Data:</b> PostgreSQL, SQLite, Redis, Alembic, Firebase, ChromaDB</p>
+  <p><b>AI:</b> RAG, embeddings, tool calling and agents, prompt engineering, evals, Gemini, OpenRouter, Ollama</p>
+  <p><b>Tools and deployment:</b> Git and GitHub, GitHub Actions, Docker, Vercel, Render, Railway, Cloudflare Pages, Postman, Claude Code</p>
 </div>
 
 <h2>Projects</h2>
@@ -91,7 +96,21 @@
 </div>
 
 <div class="proj">
-  <div class="head"><b>SYSTRAFMG</b><span>July 2026 – present</span></div>
+  <div class="head"><span><b>OnRecord</b><i>team project</i></span><span>September – November 2026</span></div>
+  <div class="stack">Next.js, React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Celery, Redis</div>
+  <ul>
+    <li>A product that helps farmers organise their sales and costs and present them when applying for financing.</li>
+    <li>My contributions: the public landing page, password reset and change-password flows, integrating the
+      agricultural workspace, and work on the printable financial reports.</li>
+    <li>Built a standalone agricultural financing edition for Demo Day, with rules-based financial insights, a
+      funding brief and a printable discussion pack.</li>
+    <li>Gave the live product demonstration at the Codetrain AI Accelerator Demo Day (11 November 2026),
+      walking the audience through how the application works.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="head"><span><b>SYSTRAFMG</b><i>active development</i></span><span>July 2026 – present</span></div>
   <div class="stack">Python, asyncio, FastAPI, SQLite, React, TypeScript, Shell, launchd, Ollama</div>
   <ul>
     <li>A network privacy tool for macOS. It shows which apps connect where and how much data they send, blocks
@@ -100,6 +119,7 @@
       resolver stops responding, so a crash doesn't take the internet down with it.</li>
     <li>Runs in the background from login, with a local dashboard. A model running on the Mac through Ollama writes
       a short daily summary, so the network history never leaves the machine.</li>
+    <li>Next: DNS leak, proxy and anonymity checks (planned, not yet built).</li>
   </ul>
 </div>
 
@@ -121,8 +141,7 @@
   <div class="stack">React, JavaScript, Tailwind CSS, Firebase, Sightengine API</div>
   <ul>
     <li>A web app that checks whether an image is AI-generated, using the Sightengine API with a Firebase backend.
-      Built during the Codetrain bootcamp.</li>
-    <li>Live at true-trace-app.vercel.app.</li>
+      Built during the Codetrain bootcamp. Live at true-trace-app.vercel.app.</li>
   </ul>
 </div>
 
@@ -137,9 +156,13 @@
   </ul>
 </div>
 
+<h2>Work Experience</h2>
+<div class="row"><span><b>Dispatch Rider &amp; Office Assistant</b></span><span>2022 – present</span></div>
+<p>Since 2024, driving has become a larger part of the role.</p>
+
 <h2>Education and Training</h2>
 <div class="row"><span><b>Codetrain</b>, Certificate in Software Engineering</span><span>2026</span></div>
-<div class="row"><span><b>MEST</b>, Certificate of Participation, AI for SMEs Workshop</span><span>2026</span></div>
+<div class="row"><span><b>MEST Africa</b>, Certificate of Participation, AI for SMEs Workshop</span><span>2026</span></div>
 <div class="row"><span><b>Bawjiase Senior High School</b>, WASSCE (Business)</span><span>2013 – 2016</span></div>
 </body>
 </html>

@@ -66,7 +66,15 @@ export const projects = [
     status: { label: "Demo Day prototype", tone: "prototype" },
     featured: true,
     team: "Group 13: Dickson Kamasah (lead), Lawrence Adagbon and me",
-    role: "In the team product, I built the public landing page, password reset and change-password flows, and the integration of the agricultural workspace and printable reports. For Demo Day I built a standalone agricultural financing edition, which we presented at the Codetrain AI Accelerator Demo Day on 11 November 2026.",
+    role: "Team member on a product led by Dickson Kamasah. The parts listed under \"My contributions\" are mine; the rest of the product is the team's work.",
+    contributions: [
+      "Built the public landing page.",
+      "Implemented the password reset and change-password flows.",
+      "Integrated the agricultural workspace into the product.",
+      "Worked on the printable financial reports.",
+      "Built the standalone agricultural financing edition used at Demo Day.",
+      "Gave the live product demonstration at the Codetrain AI Accelerator Demo Day on 11 November 2026, walking the audience through what the application does. The main pitch was a separate role.",
+    ],
     summary:
       "A team product for agricultural businesses preparing to ask for financing. It turns recorded sales and costs into a clear financial story, shows where supporting evidence is missing, and produces a pack the farmer can take to a lender.",
     problem:
@@ -83,7 +91,7 @@ export const projects = [
     architecture: [
       "Next.js and React frontend; FastAPI, SQLAlchemy and PostgreSQL backend with Celery and Redis for background work.",
       "Money is stored as whole pesewas, so there are no rounding errors, and every financial change is written to an audit log.",
-      "The team version reads uploaded documents with Docling. The Demo Day edition's insights are rules-based and labelled that way.",
+      "Two versions: the team version processes uploaded documents with Docling. The standalone Demo Day edition produces its financial insights with rules-based logic, and labels them that way. It has no AI reasoning engine.",
     ],
     decisions: [
       "The product never suggests a loan amount. The funding request is the owner's own declaration and is shown as one.",
@@ -103,15 +111,15 @@ export const projects = [
     aka: null,
     tagline: "A network privacy tool for my Mac",
     period: "July 2026 – present",
-    status: { label: "In daily use", tone: "live" },
+    status: { label: "Active development", tone: "progress" },
     featured: true,
     team: null,
     role: "Solo project.",
     summary:
-      "Shows what my Mac does on the network (which apps connect where, and how much data they move), blocks tracker and ad domains, and sends DNS lookups over an encrypted connection. Everything stays on the machine.",
+      "Shows what my Mac does on the network (which apps connect where, and how much data they move), blocks tracker and ad domains, and sends DNS lookups over an encrypted connection. Everything stays on the machine. Leak and anonymity checks are planned, not built.",
     problem:
       "I wanted to see what my own computer does on the network and block trackers for every app, without sending that history to a third-party service.",
-    users: "Me, for now. It runs on my Mac every day.",
+    users: "Me, for now. It's a personal tool for my own Mac.",
     built: [
       "A record of which apps connected where and how much data moved. Never packet contents.",
       "A local DNS resolver that blocks tracker and ad domains for every app using the system resolver, and forwards lookups over encrypted DNS.",

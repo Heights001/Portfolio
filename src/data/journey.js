@@ -50,12 +50,21 @@ export const journey = [
   {
     date: "11 Nov 2026",
     title: "OnRecord at Demo Day",
-    text: "Presented OnRecord as a team at the Codetrain AI Accelerator Demo Day.",
+    text: "Our team presented OnRecord at the Codetrain AI Accelerator Demo Day. I gave the live product demo.",
   },
 ];
 
-// Employment: Daniel has roles to add. Leave empty until he gives the details.
-export const experience = [];
+// Employment. org and details stay null until Daniel provides them; the page
+// shows only what is confirmed.
+export const experience = [
+  {
+    title: "Dispatch Rider & Office Assistant",
+    org: null, // to be confirmed by Daniel
+    date: "2022 – present",
+    note: "Since 2024, driving has become a larger part of the role.",
+    details: null, // responsibilities to be confirmed by Daniel
+  },
+];
 
 export const education = [
   { title: "Certificate in Software Engineering", org: "Codetrain", date: "2026" },
