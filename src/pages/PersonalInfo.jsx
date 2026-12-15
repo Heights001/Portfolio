@@ -23,8 +23,9 @@ function PersonalInfo() {
           <p className="mt-5 text-lg text-gray-700 max-w-2xl">
             I design, build, and ship web and mobile products end to end — from
             fintech savings apps to AI assistants grounded with RAG and agentic
-            workflows. Currently building Culture Currency in the Codetrain AI
-            Accelerator Program.
+            workflows. Recently completed the Codetrain AI Accelerator
+            Program, and my project from it, Culture Currency, was selected for
+            the GES Startup Program.
           </p>
 
           <p className="mt-3 text-gray-500">Accra, Ghana</p>

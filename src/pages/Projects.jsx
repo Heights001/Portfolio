@@ -3,7 +3,7 @@ const projects = [
     title: "Culture Currency",
     period: "Jul 2026 – Present",
     description:
-      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and language, built in the Codetrain AI Accelerator Program. A RAG chatbot grounds answers in curated sources, with tool calling, streaming responses, a plan-and-execute agent, and a full developer lab.",
+      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and language, built in the Codetrain AI Accelerator Program and selected for the GES Startup Program. A RAG chatbot grounds answers in curated sources, with tool calling, streaming responses, a plan-and-execute agent, and a full developer lab.",
     tech: ["Python", "FastAPI", "TypeScript", "React", "ChromaDB", "Gemini", "Tailwind CSS"],
     github: "https://github.com/Heights001/Culture-Currency",
     private: true
