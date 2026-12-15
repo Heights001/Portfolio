@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* Keep section headings visible below the fixed navbar when jumping to #anchors */
+html {
+  scroll-padding-top: 5rem;
+}

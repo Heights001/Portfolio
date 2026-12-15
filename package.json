@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cv": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=public/resume/Daniel_Okoh_Yeboah_CV.pdf resume/cv.html"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

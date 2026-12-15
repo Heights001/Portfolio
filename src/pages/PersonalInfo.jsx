@@ -1,25 +1,64 @@
+import profile from "../assets/profile-640.jpg";
+import SocialIcons from "../components/SocialIcons";
+import { links } from "../data/links";
+
 function PersonalInfo() {
   return (
-    <section id="personal" className="pt-24 p-6 max-w-7xl mt-20 mx-auto bg-gray-200 rounded-lg shadow-md">
-      <div className="text-center">
-        <h1 className="font-bold text-3xl sm:text-4xl tracking-tight text-gray-700">
-          Daniel Okoh Yeboah
-        </h1>
+    <section id="personal" className="pt-28 pb-12 px-6 max-w-7xl mx-auto">
+      <div className="bg-gray-100 rounded-lg shadow-md p-8 md:p-12 flex flex-col-reverse md:flex-row items-center gap-10">
+        <div className="flex-1 text-center md:text-left">
+          <span className="inline-flex items-center gap-2 text-sm font-medium text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1">
+            <span className="w-2 h-2 rounded-full bg-green-500"></span>
+            Open to entry-level Software Engineer roles
+          </span>
 
-        <h2 className="text-xl text-gray-700 tracking-wide mt-5">
-          Software and AI Engineer
-        </h2>
+          <h1 className="mt-5 font-bold text-4xl sm:text-5xl tracking-tight text-gray-800">
+            Daniel Okoh Yeboah
+          </h1>
 
-        <div className="mt-10 flex justify-center gap-4">
-          <a
-            href="/resume/Daniel_Okoh_Yeboah_CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-gray-700 text-white rounded-md px-6 py-3 font-semibold hover:bg-gray-800 inline-block"
-          >
-           View CV
-          </a>
+          <h2 className="text-xl sm:text-2xl text-green-700 font-semibold mt-3">
+            Full-Stack &amp; AI Application Engineer
+          </h2>
+
+          <p className="mt-5 text-lg text-gray-700 max-w-2xl">
+            I design, build, and ship web and mobile products end to end — from
+            fintech savings apps to AI assistants grounded with RAG and agentic
+            workflows. Currently building Culture Currency in the Codetrain AI
+            Accelerator Program.
+          </p>
+
+          <p className="mt-3 text-gray-500">Accra, Ghana</p>
+
+          <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+            <a
+              href={links.cv}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-gray-800 text-white rounded-md px-6 py-3 font-semibold hover:bg-gray-900"
+            >
+              View CV
+            </a>
+            <a
+              href="#contact"
+              className="border-2 border-gray-800 text-gray-800 rounded-md px-6 py-3 font-semibold hover:bg-gray-800 hover:text-white"
+            >
+              Get in touch
+            </a>
+          </div>
+
+          <SocialIcons
+            className="mt-8 justify-center md:justify-start"
+            linkClassName="text-gray-600 hover:text-green-600"
+          />
         </div>
+
+        <img
+          src={profile}
+          alt="Portrait of Daniel Okoh Yeboah"
+          width="256"
+          height="256"
+          className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover object-top ring-4 ring-green-400 shadow-lg"
+        />
       </div>
     </section>
   );

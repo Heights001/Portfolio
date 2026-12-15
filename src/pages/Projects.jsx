@@ -1,50 +1,55 @@
 const projects = [
   {
-    title: "True Trace",
-    description:
-      "A full-stack web application that detects whether images are AI-generated or real, giving content teams instant confidence in image authenticity.",
-    tech: ["React", "Node.js", "Express", "Firebase", "Sightengine AI", "Tailwind CSS", "Vite"],
-    github: "https://github.com/Heights001/True-Trace-App",
-    live: "https://true-trace-app.vercel.app/",
-    private: false
-  },
-  {
     title: "Culture Currency",
+    period: "Jul 2026 – Present",
     description:
-      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and community investment. Features RAG, tool calling, streaming responses, and a plan-and-execute agent with a full developer lab.",
-    tech: ["Python", "TypeScript", "FastAPI", "React", "ChromaDB", "Gemini"],
+      "Boafo AI — an AI assistant for Ghanaian culture, tourism, heritage, and language, built in the Codetrain AI Accelerator Program. A RAG chatbot grounds answers in curated sources, with tool calling, streaming responses, a plan-and-execute agent, and a full developer lab.",
+    tech: ["Python", "FastAPI", "TypeScript", "React", "ChromaDB", "Gemini", "Tailwind CSS"],
     github: "https://github.com/Heights001/Culture-Currency",
     private: true
   },
   {
-    title: "SYSTRAFMG",
+    title: "RoundUp — AI Digital Savings",
+    period: "Mar 2025 – Jun 2026",
     description:
-      "A local macOS network privacy lens — DNS resolver + connection collector that observes what your Mac does on the network and explains it in plain language. Features tracker/ad domain blocking, encrypted DNS forwarding, and an AI-powered daily narrative.",
-    tech: ["Python", "TypeScript", "Shell", "React", "FastAPI", "SQLite"],
-    github: "https://github.com/Heights001/SYSTRAFMG",
-    private: true
-  },
-  {
-    title: "True Wipe",
-    description:
-      "A powerful CLI and GUI tool to safely find and trash leftover Mac application files — Spotlight-powered search, grouped results by category, dry-run preview, and one-click trash via Finder integration.",
-    tech: ["Python", "Tkinter", "macOS", "AppleScript"],
-    github: "https://github.com/Heights001/TrueWipe",
-    private: true
-  },
-  {
-    title: "Round-Up Digital Piggy Bank",
-    description:
-      "A fullstack fintech mobile-first application that automatically saves spare change from digital transactions by rounding up each purchase to the nearest whole amount.",
-    tech: ["React Native", "TypeScript", "Node.js", "Express", "NativeWind"],
+      "A full-stack \"susu\" spare-change savings PWA that rounds up each purchase and saves the difference, with an AI savings advisor. Mobile money integration (Hubtel, Paystack), PIN-based security hardening, strict decimal arithmetic for all money values, and fail-closed security state.",
+    tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Redis", "Paystack / Hubtel MoMo"],
     github: "https://github.com/Heights001/Round-Up",
     live: "https://round-up-change.vercel.app/",
     private: true
   },
   {
-    title: "Reflections Detector App",
+    title: "True Trace",
+    period: "Jan 2026 – Mar 2026",
     description:
-      "A small project which uses device camera or flash to try and detect reflections. A beginner project of hidden camera detection.",
+      "A full-stack web app that detects whether an image is AI-generated or real, giving content teams instant confidence in image authenticity. Integrates the Sightengine image-analysis API with a Firebase backend.",
+    tech: ["React", "Node.js", "Express", "Firebase", "Sightengine AI", "Tailwind CSS"],
+    github: "https://github.com/Heights001/True-Trace-App",
+    live: "https://true-trace-app.vercel.app/",
+    private: false
+  },
+  {
+    title: "SYSTRAFMG",
+    period: "Jul 2026 – Present",
+    description:
+      "A local macOS network privacy lens: a DNS resolver and connection collector that shows what your Mac does on the network and explains it in plain language. Blocks tracker and ad domains, forwards encrypted DNS, and writes an AI-generated daily summary.",
+    tech: ["Python", "asyncio", "FastAPI", "SQLite", "TypeScript", "React", "Shell"],
+    github: "https://github.com/Heights001/SYSTRAFMG",
+    private: true
+  },
+  {
+    title: "True Wipe",
+    period: "Jul 2026 – Nov 2026",
+    description:
+      "A CLI and GUI tool that finds and safely trashes leftover Mac application files: Spotlight-powered search, results grouped by category, dry-run preview, and one-click trash through Finder.",
+    tech: ["Python", "Tkinter", "macOS", "AppleScript"],
+    github: "https://github.com/Heights001/TrueWipe",
+    private: true
+  },
+  {
+    title: "Reflections Detector",
+    description:
+      "An experiment in hidden-camera detection that uses the device camera and flash to look for lens reflections.",
     tech: ["React", "JavaScript", "Vite"],
     github: "https://github.com/Heights001/Reflections-Detector",
     private: true
@@ -65,7 +70,7 @@ const GlobeIcon = () => (
 
 function Projects() {
   return (
-    <section id="projects" className="p-6 max-w-7xl mx-auto bg-gray-100">
+    <section id="projects" className="p-6 max-w-7xl mx-auto bg-gray-100 rounded-lg mt-10">
       <div className="flex items-center mb-6">
         <div className="h-12 w-2 bg-green-500"></div>
         <h2 className="font-bold text-2xl sm:text-4xl ml-5">
@@ -77,10 +82,15 @@ function Projects() {
         {projects.map(project => (
           <div
             key={project.title}
-            className="bg-white rounded-lg shadow p-6 hover:shadow-lg transition"
+            className="bg-white rounded-lg shadow p-6 hover:shadow-lg transition flex flex-col"
           >
             <div className="flex items-start justify-between gap-3 mb-2">
-              <h3 className="text-xl font-bold">{project.title}</h3>
+              <div>
+                <h3 className="text-xl font-bold">{project.title}</h3>
+                {project.period && (
+                  <p className="text-sm text-gray-500 mt-0.5">{project.period}</p>
+                )}
+              </div>
               <span
                 className={`shrink-0 flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full border ${
                   project.private
@@ -108,15 +118,21 @@ function Projects() {
               ))}
             </div>
 
-            <div className="flex gap-4">
-              <a
-                href={project.github}
-                className="text-green-600 font-medium hover:underline"
-                target="_blank"
-                rel="noreferrer"
-              >
-                GitHub
-              </a>
+            <div className="flex flex-wrap items-center gap-4 mt-auto">
+              {project.private ? (
+                <span className="text-sm text-gray-500">
+                  Private repo · code walkthrough on request
+                </span>
+              ) : (
+                <a
+                  href={project.github}
+                  className="text-green-600 font-medium hover:underline"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub
+                </a>
+              )}
 
               {project.live && !project.private && (
                 <a
