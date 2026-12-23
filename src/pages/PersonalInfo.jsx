@@ -9,7 +9,7 @@ function PersonalInfo() {
         <div className="flex-1">
           <p className="inline-flex items-center gap-2 text-sm font-medium text-emerald-800">
             <span className="w-2 h-2 rounded-full bg-emerald-600" aria-hidden="true"></span>
-            Open to entry-level software engineering roles
+            Open to software and AI engineering roles
           </p>
 
           <h1 className="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight text-gray-900">
