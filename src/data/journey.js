@@ -3,12 +3,12 @@
 
 export const journey = [
   {
-    date: "2024",
+    date: "2023",
     title: "Started the Codetrain software engineering programme",
     text: "HTML, CSS and JavaScript. My first layouts, forms and small interfaces.",
   },
   {
-    date: "2025",
+    date: "2024",
     title: "Moved on to React",
     text: "Small React projects (forms, a shopping cart, a calculator) to get comfortable with components and state.",
   },
