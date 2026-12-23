@@ -13,15 +13,7 @@ function About() {
         <p>
           I have explored Python and APIs. I built RoundUp, a digital susu (savings) automation app, It was my first serious backend. Them in
           July 2026 I joined Codetrain's AI Accelerator and built Boafo AI: a prompted chatbot into "Culture Currency" one layer at a time,
-          then retrieval, then an agent that can use tools. Boafo was later selected for the GSE Digital AI Startup Accelerator program.
-          
-          <img
-                    src={demopic}
-                    alt="Onrecord Demo Day, 11 Nov 2026"
-                    width="256"
-                    height="256"
-                    className="mt-10 w-60 h-70 md:w-84 md:h-84 object-cover ring-1 ring-gray-200 shadow-sm"
-                  />
+          then retrieval, then an agent that can use tools. Boafo was later selected for the GSE Digital AI Startup Accelerator program.          
         </p>
         <p>
           I've also learned to build with and for other people: OnRecord, a team product where I gave the live demo at  both the AI accelerator and GIZ Demo Day, and a portfolio site for an artist. Right now I'm working on SYSTRAFMG, a network privacy tool for my own Macbook, and looking for an entry-level software engineering role where I can keep growing.
